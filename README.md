@@ -1,2 +1,1 @@
-# Credit_Risk_Model
-A model predicting whether a borrower will default or not
+[credit_risk_model_readme.md](https://github.com/user-attachments/files/36008588/credit_risk_model_readme.md)
